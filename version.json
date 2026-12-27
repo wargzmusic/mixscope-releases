@@ -1,11 +1,11 @@
 {
-  "version": "0.6.04-beta",
+  "version": "0.6.05-beta",
   "notes": [
     "AURA I, AURA IIa and AURA IIb: new limiter types in the Maximizer",
     "L/R mode in Equalizer, Dynamic EQ and Spectral Dynamics",
-    "Spectral Dynamics: each point can work on its own signal type",
-    "You can now have a second Dynamic EQ and a second Spectral Dynamics in one chain",
-    "Update check and version history in Settings > General",
+    "Spectral Dynamics: each point can work on its own signal",
+    "A second Dynamic EQ and a second Spectral Dynamics in one chain",
+    "Fixed: the Maximizer keeps getting louder when you turn up the gain",
     "Some modules sound different in existing projects. See the version history"
   ]
 }
