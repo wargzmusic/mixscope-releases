@@ -1,0 +1,9 @@
+{
+  "version": "0.6.03-beta",
+  "notes": [
+    "AURA I, AURA IIa and AURA IIb: new limiter types in the Maximizer",
+    "Spectral Dynamics: every point can work on Stereo, Mid or Side, or on Left or Right",
+    "Fixed: a second Maximizer or Limiter at 0 dB of gain no longer clips peaks that already fit under the ceiling"
+  ],
+  "download": "https://github.com/wargzmusic/mixscope-releases/releases"
+}
